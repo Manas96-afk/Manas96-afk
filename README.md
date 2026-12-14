@@ -2,11 +2,11 @@
 
 <img src="./assets/header.svg" width="100%" alt="Manas — Developer, Data and AI enthusiast" />
 
-[Portfolio source](https://github.com/Manas96-afk/portfolio-2.0) · [All repositories](https://github.com/Manas96-afk?tab=repositories) · [GitHub profile](https://github.com/Manas96-afk)
+[Portfolio source](https://github.com/Manas96-afk/portfolio-2.0) · [All repositories](https://github.com/Manas96-afk?tab=repositories)
 
 </div>
 
-## 01 / Developer overview
+## The workbench
 
 <table>
 <tr><td width="50%" valign="top">
@@ -26,7 +26,7 @@ I'm a developer interested in building useful software at the intersection of da
 </td></tr>
 </table>
 
-## 02 / Selected work
+## Selected work / 01—04
 
 <div align="center">
 <a href="https://github.com/Manas96-afk/Rasmalai-The_Persional_AI"><img src="./assets/project-01.svg" width="48%" alt="Rasmalai AI — personal AI assistant" /></a>
@@ -37,7 +37,7 @@ I'm a developer interested in building useful software at the intersection of da
 
 **More experiments:** [Deep Cleaner](https://github.com/Manas96-afk/Deep_cleaner) · [YT Cutter](https://github.com/Manas96-afk/yt-cutter) · [All-in-One Life Solver](https://github.com/Manas96-afk/all-in-one-life-solver)
 
-## 03 / Learning & development toolkit
+## Tools in my orbit
 
 | Data & analytics | Software & development |
 | :--- | :--- |
@@ -46,7 +46,7 @@ I'm a developer interested in building useful software at the intersection of da
 
 *Areas of learning and development, not proficiency ratings.*
 
-## 04 / Public repository analytics
+## By the numbers
 
 <div align="center">
 <img src="./assets/analytics.svg" width="100%" alt="Public repository analytics and language distribution" />
@@ -60,6 +60,6 @@ I'm a developer interested in building useful software at the intersection of da
 
 **MANAS / DEVELOPER WORKSPACE**
 
-Learning continuously. Building with purpose.
+Built around curiosity, not buzzwords.
 
 </div>
