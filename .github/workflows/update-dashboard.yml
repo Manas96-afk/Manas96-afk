@@ -1,0 +1,32 @@
+name: Refresh profile analytics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 2 * * *'
+  push:
+    paths:
+      - 'scripts/generate_dashboard.py'
+      - '.github/workflows/update-dashboard.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate dashboard
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_dashboard.py
+      - name: Commit changed analytics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/analytics.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public profile analytics"
+            git push
+          fi
