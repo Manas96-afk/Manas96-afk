@@ -21,15 +21,15 @@ languages = Counter()
 for repo in repos:
     languages.update(get(repo["languages_url"]))
 total = sum(languages.values())
-parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300"><rect x="1" y="1" width="858" height="298" rx="16" fill="#111827" stroke="#38445e"/><g font-family="system-ui,sans-serif">']
-def label(x,y,value,size=14,color="#cbd5e1"):
+parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300"><rect x="1" y="1" width="858" height="298" rx="16" fill="#181c19" stroke="#424b40"/><g font-family="system-ui,sans-serif">']
+def label(x,y,value,size=14,color="#d0d6c9"):
     parts.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{html.escape(str(value))}</text>')
-label(30,35,"PUBLIC REPOSITORY ANALYTICS",13,"#a5b4fc")
+label(30,35,"PUBLIC REPOSITORY ANALYTICS",13,"#e9ff70")
 for x, title, value in [(30,"Original public repositories",len(repos)),(320,"Stars received",sum(r["stargazers_count"] for r in repos)),(590,"Languages detected",len(languages))]:
-    label(x,83,value,32,"#f8fafc")
+    label(x,83,value,32,"#f6f3e8")
     label(x,107,title,13)
-label(30,150,"Language distribution by code bytes",15,"#f8fafc")
-colors=["#a78bfa","#38bdf8","#34d399","#fbbf24","#fb7185","#64748b"]
+label(30,150,"Language distribution by code bytes",15,"#f6f3e8")
+colors=["#e9ff70","#ffb47b","#95e4cf","#f6e3b5","#ed907c","#a5afa0"]
 top=languages.most_common(5)
 if len(languages)>5:
     top.append(("Other",total-sum(v for _,v in top)))
@@ -43,6 +43,6 @@ for i,(name,value) in enumerate(top):
     label(30+col*270,208+row*28,f"{name}  {value/total:.1%}",13,colors[i])
 if not total:
     label(30,208,"No language data available")
-label(30,278,"Public original repositories only / language bytes are not skill ratings",12,"#94a3b8")
+label(30,278,"Public original repositories only / language bytes are not skill ratings",12,"#a5afa0")
 parts.append("</g></svg>")
 Path("assets/analytics.svg").write_text("".join(parts),encoding="utf-8")
